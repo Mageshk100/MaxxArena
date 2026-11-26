@@ -2,9 +2,13 @@
 
 MaxxArena is an interactive coding and typing practice application that blends the immersive, professional coding environment of VS Code with the inline, responsive typing experience of Monkeytype. It offers a full-screen, responsive, two-panel layout to practice writing code efficiently and beautifully.
 
+## 🌐 Live Website
+
+**[https://maxxarena.vercel.app/](https://maxxarena.vercel.app/)**
+
 ## 🚀 Features
 
-- **Full-Screen Dual-Panel Layout**: 
+- **Full-Screen Dual-Panel Layout**:
   - **Left Panel**: Dedicated to problem information. Displays the title, problem description, and language selection.
   - **Right Panel**: The main typing/coding arena with real-time feedback.
 - **Inline Typing Experience**: Type code at lightning speeds with an experience akin to Monkeytype.
@@ -35,6 +39,7 @@ src/
 ## 💻 Getting Started
 
 ### Prerequisites
+
 Make sure you have [Node.js](https://nodejs.org/) installed on your machine.
 
 ### Installation
@@ -57,5 +62,6 @@ Make sure you have [Node.js](https://nodejs.org/) installed on your machine.
 
 4. Open your browser and navigate to the address shown in your terminal (typically `http://localhost:5173/`).
 
-## 🎨 Design Philosophy 
-MaxxArena focuses heavily on visual engagement and aesthetic excellence. By mixing vibrant colors, smooth transitions, glassmorphism UI traits, and premium micro-animations, the application engages the user continuously, turning a simple typing practice task into a delightful gaming-like experience.
+## 🎨 Design Philosophy
+
+MaxxArena focuses heavily on visual engagement and aesthetic excellence. By mixing vibrant colors, smooth transitions, glassmorphism UI traits, premium micro-animations, and a gaming-inspired interface, the application transforms coding practice into an engaging experience.
